@@ -1,5 +1,4 @@
-
-Cardiovascular disease Detection website
+Artificial Neural Network-Based CVD Detection and Classification Using ECG Signal Image Analysis
 
 A simple Flask-based web application that detects heart conditions from ECG images using feature-Based-Artificial Neural Network.
 
